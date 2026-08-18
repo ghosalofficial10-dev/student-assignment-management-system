@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Smart Student Assignment Management System</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+        <h1> Student Assignment Management System</h1>
+        <p>Manage your assignments easily</p>
+    </header>
+
+    <main>
+
+        <!-- Dashboard -->
+        <section class="dashboard">
+
+            <div class="card">
+                <h3>Total Assignments</h3>
+                <p id="totalAssignments">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Pending</h3>
+                <p id="pendingAssignments">0</p>
+            </div>
+
+            <div class="card">
+                <h3>Completed</h3>
+                <p id="completedAssignments">0</p>
+            </div>
+
+        </section>
+
+
+        <!-- Add Assignment -->
+        <section class="form-section">
+
+            <h2>Add Assignment</h2>
+
+            <form id="assignmentForm">
+
+                <input
+                    type="text"
+                    id="title"
+                    placeholder="Assignment title"
+                    required
+                >
+
+                <input
+                    type="text"
+                    id="subject"
+                    placeholder="Subject"
+                    required
+                >
+
+                <input
+                    type="date"
+                    id="deadline"
+                    required
+                >
+
+                <select id="status">
+                    <option value="Pending">Pending</option>
+                    <option value="Completed">Completed</option>
+                </select>
+
+                <button type="submit">
+                    Add Assignment
+                </button>
+
+            </form>
+
+        </section>
+
+
+        <!-- Assignment List -->
+        <section class="assignment-section">
+
+            <div class="section-header">
+                <h2>My Assignments</h2>
+
+                <input
+                    type="text"
+                    id="search"
+                    placeholder="Search assignments..."
+                >
+            </div>
+
+            <table>
+
+                <thead>
+                    <tr>
+                        <th>ID</th>
+                        <th>Title</th>
+                        <th>Subject</th>
+                        <th>Deadline</th>
+                        <th>Status</th>
+                        <th>Action</th>
+                    </tr>
+                </thead>
+
+                <tbody id="assignmentTableBody">
+                    <!-- Assignments will appear here -->
+                </tbody>
+
+            </table>
+
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
